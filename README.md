@@ -68,7 +68,7 @@ python main.py
 ```
 You: Research quantum computing
 You: Who wrote Five Point Someone?
-You: Research Python and save it
+You: Research Python
 ```
 
 Exit: `exit`, `quit`, `bye`, or `Ctrl+C`
@@ -76,9 +76,7 @@ Exit: `exit`, `quit`, `bye`, or `Ctrl+C`
 ### Files
 
 - `main.py` - Agent & conversation loop
-- `tools.py` - web_search, save_research, get_date_time
-- `models.py` - Data models
-- `logs/` - Saved research files
+- `tools.py` - web_search, duck_search, get_date_time
 
 ---
 
@@ -120,7 +118,7 @@ serve(port=5005)
 
 ## 🎯 Tech Stack
 
-- **AI**: Google Gemini 2.5 Flash
+- **AI**: Google Gemini 2.5 Flash (E-commerce), Google Gemini 2.0 Flash(Research agent)
 - **Framework**: Pydantic AI
 - **E-commerce UI**: FastHTML + HTMX
 - **Research UI**: Terminal (CLI)
